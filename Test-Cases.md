@@ -6,7 +6,7 @@
 **Project:** QACommerce - E-commerce Shopping Cart  
 **Document Version:** 1.0  
 **Author:** Camila Monteiro  
-**Date:** August 20, 2025 
+**Date:** August 20, 2025   
 **Automation Tool:** Cypress  
 **Strategy:** 10 critical test cases covering core functionality  
 
