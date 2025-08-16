@@ -1,5 +1,3 @@
-## This page describes the requirements for the shopping cart and promotions/coupons functionalities of the e-commerce project.
-
 # Functional Requirements
 
 This document describes the functional requirements for the **Shopping Cart and Promotions** feature.
