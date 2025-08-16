@@ -1,6 +1,4 @@
 # Test Cases - QACommerce
-## Core Test Cases for Automation with Cypress
-
 ---
 
 ## **Test Case Overview**
