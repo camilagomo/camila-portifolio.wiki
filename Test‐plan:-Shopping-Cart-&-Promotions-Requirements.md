@@ -96,13 +96,6 @@ This document defines the testing strategy for the **QACommerce** system using a
 - **Functionality**: System works according to User Story
 - **Usability**: Interface is intuitive for user
 - **Performance**: Fast response to user actions
-- **Robustness**: Adequate error handling and edge cases
-
-### **5.4 Validation Strategy**
-- **Acceptance Criteria**: Each User Story has clear criteria
-- **Test Scenarios**: Complete user flows
-- **Usability Metrics**: Completion time, error rate
-- **User Feedback**: Subjective experience evaluation
 
 ---
 
