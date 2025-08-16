@@ -1,5 +1,5 @@
 # 📋 Test Plan - QACommerce
-## Facilitated Test Plan according to ISO 29119-3 with User Stories Approach
+## Test Plan according to ISO 29119-3 with User Stories Approach
 
 ---
 
@@ -91,11 +91,6 @@ This document defines the testing strategy for the **QACommerce** system using a
 2. **Acceptance Testing**: Verify acceptance criteria
 3. **Usability Testing**: Validate user experience
 4. **Integration Testing**: Verify interaction between functionalities
-
-### **5.3 Test Criteria per User Story**
-- **Functionality**: System works according to User Story
-- **Usability**: Interface is intuitive for user
-- **Performance**: Fast response to user actions
 
 ---
 
@@ -232,13 +227,6 @@ This document defines the testing strategy for the **QACommerce** system using a
 - [ ] Interface works on tablet (768px-1199px)
 - [ ] Interface works on mobile (320px-767px)
 - [ ] Navigation is functional on all devices
-
-#### **US-UI-002: Complete Purchase**
-**Acceptance Criteria:**
-- [ ] Checkout button is visible when there are items
-- [ ] Checkout process is clear and intuitive
-- [ ] Order summary is displayed
-- [ ] Success confirmation is provided
 
 ### **7.5 Administrative User Stories**
 
