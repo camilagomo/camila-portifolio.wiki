@@ -24,7 +24,7 @@
 
 ## **SHOPPING CART TEST CASES**
 
-### **TC-CART-001: Add Product to Cart (Automated)**
+### **TC-CART-001: Add Product to Cart**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-CART-001 |
@@ -50,7 +50,7 @@
 
 ---
 
-### **TC-CART-002: Update Product Quantity (Automated)**
+### **TC-CART-002: Update Product Quantity**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-CART-002 |
@@ -76,7 +76,7 @@
 
 ---
 
-### **TC-CART-003: Remove Product from Cart (Automated)**
+### **TC-CART-003: Remove Product from Cart**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-CART-003 |
@@ -104,7 +104,7 @@
 
 ## **COUPON SYSTEM TEST CASES**
 
-### **TC-COUPON-001: Apply Valid Coupon (Automated)**
+### **TC-COUPON-001: Apply Valid Coupon**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-COUPON-001 |
@@ -130,7 +130,7 @@
 
 ---
 
-### **TC-COUPON-002: Remove Applied Coupon (Automated)**
+### **TC-COUPON-002: Remove Applied Coupon**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-COUPON-002 |
@@ -158,7 +158,7 @@
 
 ## **PROMOTION SYSTEM TEST CASES**
 
-### **TC-PROMO-001: Automatic Promotion Application (Automated)**
+### **TC-PROMO-001: Automatic Promotion Application**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-PROMO-001 |
@@ -184,7 +184,7 @@
 
 ---
 
-### **TC-PROMO-002: Promotion Rules Validation (Automated)**
+### **TC-PROMO-002: Promotion Rules Validation**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-PROMO-002 |
@@ -212,7 +212,7 @@
 
 ## **USER INTERFACE TEST CASES**
 
-### **TC-UI-001: Responsive Design (Automated)**
+### **TC-UI-001: Responsive Design**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-UI-001 |
@@ -238,7 +238,7 @@
 
 ---
 
-### **TC-UI-002: Checkout Process (Automated)**
+### **TC-UI-002: Checkout Process**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-UI-002 |
@@ -266,7 +266,7 @@
 
 ## **ADMINISTRATIVE TEST CASES**
 
-### **TC-ADMIN-001: Create Promotion (Automated)**
+### **TC-ADMIN-001: Create Promotion**
 | Field | Value |
 |-------|-------|
 | **ID** | TC-ADMIN-001 |
