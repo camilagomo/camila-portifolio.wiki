@@ -251,25 +251,25 @@ This document defines the testing strategy for the **QACommerce** system using a
 
 ---
 
-## 📝 **8. APPROVALS**
+## **8. APPROVALS**
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
-| **Test Manager** | Camila Monteiro | _________________ | 08/23/2024 |
-| **Test Designer** | Camila Monteiro | _________________ | _________________ |
+| **Tech Lead** | Adam | _________________ | 08/23/2025 |
+| **Product Owner** | Paula | _________________ | _________________ |
 
 ---
 
-## 📚 **9. REFERENCES**
+## **9. REFERENCES**
 
-- **ISO 29119-3**: Software and systems engineering - Software testing - Part 3: Test documentation
+- **ISO 29119-3**: Software and systems engineering 
 - **User Stories**: Agile methodology for requirements definition
 - **Acceptance Criteria**: Validation criteria for each User Story
 - **Behavior-Driven Development**: Approach for behavior-based testing
 
 ---
 
-## 📋 **10. APPENDICES**
+## **10. APPENDICES**
 
 ### **A. Glossary of Terms**
 - **User Story**: Description of functionality from user perspective
